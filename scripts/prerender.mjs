@@ -176,6 +176,10 @@ const PAGE_META = {
     title: '60% or 7%? How to read a railway reuse figure | Tesseract Academy for the Public Sector',
     description: 'Network Rail reused 60.2% of its waste in 2025/26, and 7% of its waste and virgin materials. Both are correct. A plain guide to why the figures differ, a worked ballast example and six questions to ask of any reuse figure.',
   },
+  '/research/rail-material-pilot': {
+    title: 'Ballast weighs the most. Relaid rail could save far more carbon | Tesseract Academy for the Public Sector',
+    description: 'A pilot assessment of four rail materials from public figures. If Britain matched Germany\'s 2025 reuse rates, relaid rail would save about 17 to 42 times the carbon of used ballast. Every input is labelled as evidence or assumption.',
+  },
   '/research/train-fleet-age-reuse': {
     title: 'Nearly a third of Britain\'s rail vehicles are in fleets averaging over 20 years old | Tesseract Academy for the Public Sector',
     description: '5,008 of 15,419 passenger vehicles run in fleets averaging over 20 years old. In 2026 ScotRail extended leases on 543 vehicles by 3 to 10 years. Fleets that leave supply parts and fleets that stay need them, so the reuse plan differs.',

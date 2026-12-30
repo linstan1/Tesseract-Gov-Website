@@ -240,13 +240,21 @@ export const Research: React.FC = () => {
            </li>
         </PublicationGroup>
 
-        <PublicationGroup title="Rail" count={3}>
+        <PublicationGroup title="Rail" count={4}>
            <li className="pb-8 border-b border-gov-border/50 last:border-0 last:pb-0">
              <Link to="/research/rail-contracts-ending-2027-2031"><h3 className="font-semibold text-lg text-gov-blue mb-2 hover:text-gov-blue-dark hover:underline transition-colors">241 rail contracts end by 2031. Each is a chance to ask for reuse</h3></Link>
              <p className="text-sm text-gov-secondary mb-3 font-medium">Open research on public procurement data, 2026</p>
              <p className="text-base text-gov-dark/90 leading-relaxed">We read 225,196 UK procurement processes and found 241 contracts for physical railway assets in Great Britain with a stated end date from 2027 to 2031. 101 cover trains, parts and maintenance equipment. Six of 714 notices outside waste contracts mention reuse, recycling or the circular economy.</p>
              <div className="mt-3 flex flex-wrap gap-3 items-center">
                <Link to="/research/rail-contracts-ending-2027-2031" className="text-sm font-medium text-gov-blue hover:text-gov-blue-dark hover:underline transition-colors">Read the study</Link>
+             </div>
+           </li>
+           <li className="pb-8 border-b border-gov-border/50 last:border-0 last:pb-0">
+             <Link to="/research/rail-material-pilot"><h3 className="font-semibold text-lg text-gov-blue mb-2 hover:text-gov-blue-dark hover:underline transition-colors">Ballast weighs the most. Relaid rail could save far more carbon</h3></Link>
+             <p className="text-sm text-gov-secondary mb-3 font-medium">Open research on public figures, 2026</p>
+             <p className="text-base text-gov-dark/90 leading-relaxed">A pilot assessment of four rail materials from public figures. If Britain matched Germany&apos;s 2025 reuse rates, relaid rail would save about 17 to 42 times the carbon of used ballast. Every input is labelled as evidence or assumption.</p>
+             <div className="mt-3 flex flex-wrap gap-3 items-center">
+               <Link to="/research/rail-material-pilot" className="text-sm font-medium text-gov-blue hover:text-gov-blue-dark hover:underline transition-colors">Read the study</Link>
              </div>
            </li>
            <li className="pb-8 border-b border-gov-border/50 last:border-0 last:pb-0">

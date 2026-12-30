@@ -41,6 +41,7 @@ const NeurosymbolicSpaceKg = lazy(() => import('./pages/research/NeurosymbolicSp
 const RailContractsCalendar = lazy(() => import('./pages/research/RailContractsCalendar').then(m => ({ default: m.RailContractsCalendar })));
 const RailReuseFigures = lazy(() => import('./pages/research/RailReuseFigures').then(m => ({ default: m.RailReuseFigures })));
 const TrainFleetAge = lazy(() => import('./pages/research/TrainFleetAge').then(m => ({ default: m.TrainFleetAge })));
+const RailMaterialPilot = lazy(() => import('./pages/research/RailMaterialPilot').then(m => ({ default: m.RailMaterialPilot })));
 const WasteReportingLoss = lazy(() => import('./pages/research/WasteReportingLoss').then(m => ({ default: m.WasteReportingLoss })));
 const FinancialAnswerVerification = lazy(() => import('./pages/research/FinancialAnswerVerification').then(m => ({ default: m.FinancialAnswerVerification })));
 const InvestmentFundOntology = lazy(() => import('./pages/research/InvestmentFundOntology').then(m => ({ default: m.InvestmentFundOntology })));
@@ -283,6 +284,10 @@ const PAGE_META: Record<string, { title: string; description: string }> = {
   '/research/railway-reuse-figures': {
     title: '60% or 7%? How to read a railway reuse figure | Tesseract Academy for the Public Sector',
     description: 'Network Rail reused 60.2% of its waste in 2025/26, and 7% of its waste and virgin materials. Both are correct. A plain guide to why the figures differ, a worked ballast example and six questions to ask of any reuse figure.',
+  },
+  '/research/rail-material-pilot': {
+    title: 'Ballast weighs the most. Relaid rail could save far more carbon | Tesseract Academy for the Public Sector',
+    description: 'A pilot assessment of four rail materials from public figures. If Britain matched Germany\'s 2025 reuse rates, relaid rail would save about 17 to 42 times the carbon of used ballast. Every input is labelled as evidence or assumption.',
   },
   '/research/train-fleet-age-reuse': {
     title: 'Nearly a third of Britain\'s rail vehicles are in fleets averaging over 20 years old | Tesseract Academy for the Public Sector',
@@ -743,6 +748,7 @@ const App: React.FC = () => {
               <Route path="/research/rail-contracts-ending-2027-2031" element={<RailContractsCalendar />} />
               <Route path="/research/railway-reuse-figures" element={<RailReuseFigures />} />
               <Route path="/research/train-fleet-age-reuse" element={<TrainFleetAge />} />
+              <Route path="/research/rail-material-pilot" element={<RailMaterialPilot />} />
               <Route path="/research/financial-answer-verification" element={<FinancialAnswerVerification />} />
               <Route path="/research/investment-fund-ontology" element={<InvestmentFundOntology />} />
               <Route path="/research/insurance-register-ontology" element={<InsuranceRegisterOntology />} />

@@ -48,6 +48,7 @@ import { NeurosymbolicSpaceKg } from './pages/research/NeurosymbolicSpaceKg';
 import { RailContractsCalendar } from './pages/research/RailContractsCalendar';
 import { RailReuseFigures } from './pages/research/RailReuseFigures';
 import { TrainFleetAge } from './pages/research/TrainFleetAge';
+import { RailMaterialPilot } from './pages/research/RailMaterialPilot';
 import { WasteReportingLoss } from './pages/research/WasteReportingLoss';
 import { FinancialAnswerVerification } from './pages/research/FinancialAnswerVerification';
 import { InvestmentFundOntology } from './pages/research/InvestmentFundOntology';
@@ -186,6 +187,7 @@ const SSRApp: React.FC = () => (
         <Route path="/research/rail-contracts-ending-2027-2031" element={<RailContractsCalendar />} />
         <Route path="/research/railway-reuse-figures" element={<RailReuseFigures />} />
         <Route path="/research/train-fleet-age-reuse" element={<TrainFleetAge />} />
+        <Route path="/research/rail-material-pilot" element={<RailMaterialPilot />} />
         <Route path="/research/financial-answer-verification" element={<FinancialAnswerVerification />} />
         <Route path="/research/investment-fund-ontology" element={<InvestmentFundOntology />} />
         <Route path="/research/insurance-register-ontology" element={<InsuranceRegisterOntology />} />

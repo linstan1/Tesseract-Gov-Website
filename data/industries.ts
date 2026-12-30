@@ -162,6 +162,7 @@ export const INDUSTRIES: Industry[] = [
     delivered: [],
     research: [
       { route: '/research/rail-contracts-ending-2027-2031', title: '241 rail contracts end by 2031. Each is a chance to ask for reuse' },
+      { route: '/research/rail-material-pilot', title: 'Ballast weighs the most. Relaid rail could save far more carbon' },
       { route: '/research/railway-reuse-figures', title: '60% or 7%? How to read a railway reuse figure' },
       { route: '/research/train-fleet-age-reuse', title: 'Nearly a third of Britain\'s rail vehicles are in fleets averaging over 20 years old' },
     ],
