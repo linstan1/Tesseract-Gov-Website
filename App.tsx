@@ -38,6 +38,9 @@ const IndustrialOntologyCrosswalks = lazy(() => import('./pages/research/Industr
 const ParametricPayoutAssurance = lazy(() => import('./pages/research/ParametricPayoutAssurance').then(m => ({ default: m.ParametricPayoutAssurance })));
 const ConstructionStandardsCrosswalks = lazy(() => import('./pages/research/ConstructionStandardsCrosswalks').then(m => ({ default: m.ConstructionStandardsCrosswalks })));
 const NeurosymbolicSpaceKg = lazy(() => import('./pages/research/NeurosymbolicSpaceKg').then(m => ({ default: m.NeurosymbolicSpaceKg })));
+const RailContractsCalendar = lazy(() => import('./pages/research/RailContractsCalendar').then(m => ({ default: m.RailContractsCalendar })));
+const RailReuseFigures = lazy(() => import('./pages/research/RailReuseFigures').then(m => ({ default: m.RailReuseFigures })));
+const TrainFleetAge = lazy(() => import('./pages/research/TrainFleetAge').then(m => ({ default: m.TrainFleetAge })));
 const WasteReportingLoss = lazy(() => import('./pages/research/WasteReportingLoss').then(m => ({ default: m.WasteReportingLoss })));
 const FinancialAnswerVerification = lazy(() => import('./pages/research/FinancialAnswerVerification').then(m => ({ default: m.FinancialAnswerVerification })));
 const InvestmentFundOntology = lazy(() => import('./pages/research/InvestmentFundOntology').then(m => ({ default: m.InvestmentFundOntology })));
@@ -152,6 +155,10 @@ const PAGE_META: Record<string, { title: string; description: string }> = {
   '/industries/energy-environment-climate': {
     title: 'Energy, Environment and Climate | Tesseract Academy for the Public Sector',
     description: 'Commissioned by WRAP to build a digital Food Loss and Waste data taxonomy for its Food Programme and the global Food Pact Network. Open research on UK waste reporting, wastewater effluent data quality and the UK nature-governance landscape.',
+  },
+  '/industries/rail': {
+    title: 'Rail | Tesseract Academy for the Public Sector',
+    description: 'Open research on how Britain\'s railway buys, maintains and retires its physical assets: 241 contracts ending from 2027 to 2031, how to read reuse figures, and what an ageing train fleet means for reusing parts.',
   },
   '/industries/education-skills': {
     title: 'Education and Skills | Tesseract Academy for the Public Sector',
@@ -268,6 +275,18 @@ const PAGE_META: Record<string, { title: string; description: string }> = {
   '/research/space-metrics-crosswalk': {
     title: 'Space debris metrics crosswalk: an open composition checker for metrics that cannot be added | Tesseract Academy for the Public Sector',
     description: 'The two premier orbital debris engineering models disagree by a factor of 2.3 to 3.0 at the 1 cm collision-risk threshold, and by almost two orders of magnitude in the sub-millimetre regime, because they partition the same physical population along orthogonal axes: MASTER-8 by generative source, ORDEM 3.1 by material density. Every indicator built on either model silently inherits that partition and never declares it. An open, MIT-licensed composition checker built on QUDT, SOSA/SSN and PROV-O that refuses invalid combinations with a reason and states what may be done instead.',
+  },
+  '/research/rail-contracts-ending-2027-2031': {
+    title: '241 rail contracts end by 2031: each is a chance to ask for reuse | Tesseract Academy for the Public Sector',
+    description: 'We read 225,196 UK procurement processes and found 241 contracts for physical railway assets in Great Britain with a stated end date from 2027 to 2031. 101 cover trains, parts and maintenance equipment. Six of 714 notices outside waste contracts mention reuse, recycling or the circular economy.',
+  },
+  '/research/railway-reuse-figures': {
+    title: '60% or 7%? How to read a railway reuse figure | Tesseract Academy for the Public Sector',
+    description: 'Network Rail reused 60.2% of its waste in 2025/26, and 7% of its waste and virgin materials. Both are correct. A plain guide to why the figures differ, a worked ballast example and six questions to ask of any reuse figure.',
+  },
+  '/research/train-fleet-age-reuse': {
+    title: 'Nearly a third of Britain\'s rail vehicles are in fleets averaging over 20 years old | Tesseract Academy for the Public Sector',
+    description: '5,008 of 15,419 passenger vehicles run in fleets averaging over 20 years old. In 2026 ScotRail extended leases on 543 vehicles by 3 to 10 years. Fleets that leave supply parts and fleets that stay need them, so the reuse plan differs.',
   },
   '/research/waste-reporting-loss': {
     title: 'Waste vocabulary crosswalk: half the detail dies on the way to the UK return | Tesseract Academy for the Public Sector',
@@ -691,6 +710,7 @@ const App: React.FC = () => {
               <Route path="/industries/health-life-sciences" element={<IndustryPage slug="health-life-sciences" />} />
               <Route path="/industries/energy-environment-climate" element={<IndustryPage slug="energy-environment-climate" />} />
               <Route path="/industries/education-skills" element={<IndustryPage slug="education-skills" />} />
+              <Route path="/industries/rail" element={<IndustryPage slug="rail" />} />
               <Route path="/partnerships" element={<Partnerships />} />
               <Route path="/compliance" element={<Compliance />} />
               <Route path="/accessibility" element={<Accessibility />} />
@@ -720,6 +740,9 @@ const App: React.FC = () => {
               <Route path="/research/construction-standards-crosswalks" element={<ConstructionStandardsCrosswalks />} />
               <Route path="/research/neurosymbolic-space-kg" element={<NeurosymbolicSpaceKg />} />
               <Route path="/research/waste-reporting-loss" element={<WasteReportingLoss />} />
+              <Route path="/research/rail-contracts-ending-2027-2031" element={<RailContractsCalendar />} />
+              <Route path="/research/railway-reuse-figures" element={<RailReuseFigures />} />
+              <Route path="/research/train-fleet-age-reuse" element={<TrainFleetAge />} />
               <Route path="/research/financial-answer-verification" element={<FinancialAnswerVerification />} />
               <Route path="/research/investment-fund-ontology" element={<InvestmentFundOntology />} />
               <Route path="/research/insurance-register-ontology" element={<InsuranceRegisterOntology />} />

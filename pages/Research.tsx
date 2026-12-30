@@ -240,6 +240,33 @@ export const Research: React.FC = () => {
            </li>
         </PublicationGroup>
 
+        <PublicationGroup title="Rail" count={3}>
+           <li className="pb-8 border-b border-gov-border/50 last:border-0 last:pb-0">
+             <Link to="/research/rail-contracts-ending-2027-2031"><h3 className="font-semibold text-lg text-gov-blue mb-2 hover:text-gov-blue-dark hover:underline transition-colors">241 rail contracts end by 2031. Each is a chance to ask for reuse</h3></Link>
+             <p className="text-sm text-gov-secondary mb-3 font-medium">Open research on public procurement data, 2026</p>
+             <p className="text-base text-gov-dark/90 leading-relaxed">We read 225,196 UK procurement processes and found 241 contracts for physical railway assets in Great Britain with a stated end date from 2027 to 2031. 101 cover trains, parts and maintenance equipment. Six of 714 notices outside waste contracts mention reuse, recycling or the circular economy.</p>
+             <div className="mt-3 flex flex-wrap gap-3 items-center">
+               <Link to="/research/rail-contracts-ending-2027-2031" className="text-sm font-medium text-gov-blue hover:text-gov-blue-dark hover:underline transition-colors">Read the study</Link>
+             </div>
+           </li>
+           <li className="pb-8 border-b border-gov-border/50 last:border-0 last:pb-0">
+             <Link to="/research/railway-reuse-figures"><h3 className="font-semibold text-lg text-gov-blue mb-2 hover:text-gov-blue-dark hover:underline transition-colors">60% or 7%? How to read a railway reuse figure</h3></Link>
+             <p className="text-sm text-gov-secondary mb-3 font-medium">Open research on public reporting, 2026</p>
+             <p className="text-base text-gov-dark/90 leading-relaxed">Network Rail reused 60.2% of its waste in 2025/26, and 7% of its waste and virgin materials. Both are correct. A plain guide to why the figures differ, a worked ballast example and six questions to ask of any reuse figure.</p>
+             <div className="mt-3 flex flex-wrap gap-3 items-center">
+               <Link to="/research/railway-reuse-figures" className="text-sm font-medium text-gov-blue hover:text-gov-blue-dark hover:underline transition-colors">Read the study</Link>
+             </div>
+           </li>
+           <li className="pb-8 border-b border-gov-border/50 last:border-0 last:pb-0">
+             <Link to="/research/train-fleet-age-reuse"><h3 className="font-semibold text-lg text-gov-blue mb-2 hover:text-gov-blue-dark hover:underline transition-colors">Nearly a third of Britain&apos;s rail vehicles are in fleets averaging over 20 years old</h3></Link>
+             <p className="text-sm text-gov-secondary mb-3 font-medium">Open research on regulator statistics and contract notices, 2026</p>
+             <p className="text-base text-gov-dark/90 leading-relaxed">5,008 of 15,419 passenger vehicles run in fleets averaging over 20 years old. In 2026 ScotRail extended leases on 543 vehicles by 3 to 10 years. Fleets that leave supply parts and fleets that stay need them, so the reuse plan differs.</p>
+             <div className="mt-3 flex flex-wrap gap-3 items-center">
+               <Link to="/research/train-fleet-age-reuse" className="text-sm font-medium text-gov-blue hover:text-gov-blue-dark hover:underline transition-colors">Read the study</Link>
+             </div>
+           </li>
+        </PublicationGroup>
+
         <PublicationGroup title="Environment & climate" count={5}>
            <li className="pb-8 border-b border-gov-border/50 last:border-0 last:pb-0">
              <Link to="/research/parametric-payout-assurance"><h3 className="font-semibold text-lg text-gov-blue mb-2 hover:text-gov-blue-dark hover:underline transition-colors">Can a Parametric Climate Insurance Product Prove It Paid?</h3></Link>

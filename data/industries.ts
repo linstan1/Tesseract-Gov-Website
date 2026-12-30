@@ -153,6 +153,20 @@ export const INDUSTRIES: Industry[] = [
     ],
   },
   {
+    slug: 'rail',
+    name: 'Rail',
+    metaTitle: 'Rail | Tesseract Academy for the Public Sector',
+    metaDesc: 'Open research on how Britain\'s railway buys, maintains and retires its physical assets: 241 contracts ending from 2027 to 2031, how to read reuse figures, and what an ageing train fleet means for reusing parts.',
+    lede: 'We study how Britain\'s railway buys, maintains and retires its physical assets, using public data that anyone can check.',
+    body: 'A railway holds a huge stock of steel, stone, concrete and equipment, and much of it still has value when it is taken out. Finding that value early means knowing what is coming free, when, and who could use it next. We start with the public record: contract notices, regulator statistics and annual reports. Then we show what it can answer and where a better record is needed.',
+    delivered: [],
+    research: [
+      { route: '/research/rail-contracts-ending-2027-2031', title: '241 rail contracts end by 2031. Each is a chance to ask for reuse' },
+      { route: '/research/railway-reuse-figures', title: '60% or 7%? How to read a railway reuse figure' },
+      { route: '/research/train-fleet-age-reuse', title: 'Nearly a third of Britain\'s rail vehicles are in fleets averaging over 20 years old' },
+    ],
+  },
+  {
     slug: 'education-skills',
     name: 'Education and skills',
     metaTitle: 'Education and Skills | Tesseract Academy for the Public Sector',

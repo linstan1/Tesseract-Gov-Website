@@ -45,6 +45,9 @@ import { IndustrialOntologyCrosswalks } from './pages/research/IndustrialOntolog
 import { ParametricPayoutAssurance } from './pages/research/ParametricPayoutAssurance';
 import { ConstructionStandardsCrosswalks } from './pages/research/ConstructionStandardsCrosswalks';
 import { NeurosymbolicSpaceKg } from './pages/research/NeurosymbolicSpaceKg';
+import { RailContractsCalendar } from './pages/research/RailContractsCalendar';
+import { RailReuseFigures } from './pages/research/RailReuseFigures';
+import { TrainFleetAge } from './pages/research/TrainFleetAge';
 import { WasteReportingLoss } from './pages/research/WasteReportingLoss';
 import { FinancialAnswerVerification } from './pages/research/FinancialAnswerVerification';
 import { InvestmentFundOntology } from './pages/research/InvestmentFundOntology';
@@ -150,6 +153,7 @@ const SSRApp: React.FC = () => (
         <Route path="/industries/health-life-sciences" element={<IndustryPage slug="health-life-sciences" />} />
         <Route path="/industries/energy-environment-climate" element={<IndustryPage slug="energy-environment-climate" />} />
         <Route path="/industries/education-skills" element={<IndustryPage slug="education-skills" />} />
+        <Route path="/industries/rail" element={<IndustryPage slug="rail" />} />
         <Route path="/partnerships" element={<Partnerships />} />
         <Route path="/compliance" element={<Compliance />} />
         <Route path="/accessibility" element={<Accessibility />} />
@@ -179,6 +183,9 @@ const SSRApp: React.FC = () => (
         <Route path="/research/construction-standards-crosswalks" element={<ConstructionStandardsCrosswalks />} />
         <Route path="/research/neurosymbolic-space-kg" element={<NeurosymbolicSpaceKg />} />
         <Route path="/research/waste-reporting-loss" element={<WasteReportingLoss />} />
+        <Route path="/research/rail-contracts-ending-2027-2031" element={<RailContractsCalendar />} />
+        <Route path="/research/railway-reuse-figures" element={<RailReuseFigures />} />
+        <Route path="/research/train-fleet-age-reuse" element={<TrainFleetAge />} />
         <Route path="/research/financial-answer-verification" element={<FinancialAnswerVerification />} />
         <Route path="/research/investment-fund-ontology" element={<InvestmentFundOntology />} />
         <Route path="/research/insurance-register-ontology" element={<InsuranceRegisterOntology />} />
