@@ -73,17 +73,27 @@ export const RailMaterialPilot: React.FC = () => (
 
     <Section title="Repair, recondition or remanufacture?">
       <P>
-        The words matter, because they promise different things to the engineer who has to accept the part. The British standard for the process, BS 8887-220, describes remanufacture as bringing a used product to at least its original performance, with a warranty at least equal to a new one. We checked three rail examples against that test, using only what has been published.
+        The words matter, because they promise different things to the engineer who has to accept the part. The British standard for the process, BS 8887-220, describes remanufacture as bringing a used product to at least its original performance, with a warranty at least equal to a new one. We checked four rail examples against that test, using only what has been published.
       </P>
       <DataTable
-        label="Three rail examples tested against the meaning of remanufacture"
+        label="Four rail examples tested against the meaning of remanufacture"
         head={['Example', 'What is published', 'What we would call it', 'What would make it remanufacture']}
         rows={[
+          ['Train air-conditioning compressors', 'Returned to original factory specification; 98% of returned units suitable', 'Remanufactured, subject to the warranty', 'A published warranty equal to a new compressor'],
           ['Signalling relays', 'Stripped, cleaned, set and tested to industry standards; described as "as-new"', 'Reconditioned', 'A published warranty equal to a new relay'],
           ['Rail', 'Tested, then graded for main line, or for sidings and slow track', 'Reused, sometimes in a lighter duty', 'Not the aim: a lighter duty is a good result'],
           ['Wheelsets', 'Network Rail let a supply and overhaul contract in July 2026', 'Overhauled', 'The overhaul specification, which is not in the notice'],
         ]}
       />
+    </Section>
+
+    <Section title="A closer look: compressors">
+      <P>
+        Green Point UK rebuilds the compressors used in train air conditioning for Siemens Mobility. It had completed more than 200 by December 2024, for Class 185 and Desiro trains. Three things make it work. The units come out at a planned point, before wear sets in. About 98% of those returned are fit to rebuild. Each keeps its original serial number beside a new one, so its history stays with it.
+      </P>
+      <P>
+        What we could not find is the price against new, the carbon saved or the warranty. Those are the questions for the next buyer, and there will be several: our contracts study found seven contracts for heating, cooling and ventilation equipment on trains, held by four buyers, ending from 2027 to 2031.
+      </P>
     </Section>
 
     <Section title="How sure are we?">
@@ -122,6 +132,7 @@ export const RailMaterialPilot: React.FC = () => (
         { href: 'https://www.britishsteel.co.uk/wp-content/uploads/2026/07/British-Steel-Rails-and-Sections-EPD-2026.pdf', text: 'Rails and Sections Environmental Product Declaration, British Steel, July 2026' },
         { href: 'https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026', text: 'Greenhouse gas reporting: conversion factors 2026, UK Government' },
         { href: 'https://www.unipart.com/case-study/maximising-value-with-circular-relay-servicing-for-network-rail/', text: 'Circular relay servicing for Network Rail, Unipart' },
+        { href: 'https://acrjournal.uk/news/green-point-keeping-train-fleet-on-track', text: 'Green Point keeping train fleet on track, ACR Journal, 4 December 2024' },
         { href: 'https://www.networkrail.co.uk/stories/recycling-recovered-railway-materials-at-our-whitemoor-facility/', text: 'Recycling recovered railway materials at Whitemoor, Network Rail' },
         { href: 'https://knowledge.bsigroup.com/products/design-for-manufacture-assembly-disassembly-and-end-of-life-processing-made-the-process-of-remanufacture-specification', text: 'BS 8887-220, the process of remanufacture, BSI' },
         { href: RAIL_REPO, text: 'The calculation, with every input and its label' },
